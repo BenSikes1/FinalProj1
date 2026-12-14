@@ -46,6 +46,7 @@ def bar_chart(merged_data):
     plt.figure(layout="constrained")
     plt.bar(x,y, color=["red", "yellow", "blue", "black", "green", "aqua", "purple", "olive", "pink"])
     plt.xticks(fontsize=8)
+    plt.title("Counts of Unique Exercises")
     plt.show
 
 def pie_chart(merged_data):
@@ -59,4 +60,5 @@ def pie_chart(merged_data):
 
     plt.figure(layout = "constrained")
     plt.pie(values, labels=labels, colors = colors, autopct="%1.1f%%")
+    plt.title("Distribution of Hours of Exercise")
     plt.show
